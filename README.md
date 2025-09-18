@@ -43,8 +43,8 @@ Follow these steps to set up and run the application locally.
 1.  **Clone the repository:**
 
     ```bash
-    https://github.com/srikurmadasupraneeth/AI_Meeting_Summarizer
-    cd ai-meeting-summarizer
+    https://github.com/yaminii5/Meeting-summarizer-Ai
+    
     ```
 
 2.  **Install the dependencies:**
@@ -123,4 +123,4 @@ The application will be accessible at `https://ai-meeting-summarizer-puzi.onrend
 
 ### **Author**
 
-*Srikurmadasu Praneeth.*
+*KARRI YAMINI.*
